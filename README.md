@@ -9,5 +9,4 @@ How to use:
 - 4: Press your left joystick down to open ui!
 - 5: Enjoy!
 
-Credits:
-- iidk/goldentrophy -> MediaManager.cs
+!Uses old version of gtag!
